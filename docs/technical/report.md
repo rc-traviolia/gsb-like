@@ -10,4 +10,4 @@ Formats the result line.
 
 ## Behavior
 
-The result is one line: `Prices: <count> | Total: <total>`.
+The result is one line: `Prices: <count> ; Total: <total>`.
