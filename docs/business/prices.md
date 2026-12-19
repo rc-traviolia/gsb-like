@@ -17,7 +17,7 @@ A person who has a list of prices and needs the total.
 | PRC-001 | The total is the sum of the unrounded prices. Only the total is rounded. |
 | PRC-002 | The total is rounded to 2 decimal places. A total exactly halfway between two values rounds away from zero. |
 | PRC-003 | A price is a whole number or a decimal number with at most 4 decimal places. It can be negative. |
-| PRC-004 | If any line is not a price, the whole list is rejected and no total is given. |
+| PRC-004 | If `parsePrices` finds a line that is not a price, the whole list is rejected and no total is given. |
 | PRC-005 | Blank lines are ignored and are not counted. |
 
 ## Acceptance criteria

@@ -4,7 +4,7 @@ Implements: `PRC-001`, `PRC-002`
 
 ## Responsibility
 
-Adds prices and formats the total.
+Adds prices and formats the total. The total follows the count after a `;`.
 
 ## Location
 

@@ -1,4 +1,4 @@
-const PLACES = 2;
+const PLACES = 3;
 
 // prices are BigInt counts of 1/10000.
 function totalPrices(prices) {

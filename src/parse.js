@@ -1,6 +1,6 @@
 // Returns the prices in text as BigInt counts of 1/10000.
 function parsePrices(text) {
-  const lines = text.split('\n').map((line) => line.trim()).filter((line) => line !== '');
+  const lines = text.split('\n').map((line) => line.trim());
   return lines.map((line) => {
     const match = /^([+-]?)(\d+)(?:\.(\d{1,4}))?$/.exec(line);
     if (!match) throw new Error(`Invalid price: ${line}`);

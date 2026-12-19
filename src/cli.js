@@ -5,7 +5,7 @@ const { totalPrices } = require('./total.js');
 
 async function main(args) {
   if (args.length !== 1) {
-    console.error('Usage: node src/cli.js <file-or-url>');
+    console.error('Usage: prices <file-or-url>');
     return 2;
   }
   try {
