@@ -5,6 +5,7 @@
 Build, dependency, test and other project files that no technical doc owns. One bullet per path, path in backticks.
 
 - `test/`
+- `lib/`
 
 ## Source
 

@@ -2,7 +2,7 @@
 
 ## Responsibility
 
-Connects the price source, the parser, the total and the report.
+Joins the price source, the parser, the total and the report.
 
 ## Location
 
