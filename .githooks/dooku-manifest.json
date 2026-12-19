@@ -1,0 +1,20 @@
+{
+  ".agents/skills/dooku-minimize-code/SKILL.md": "9954b6d69fb337f2da8c127aaaad9f91cbeda6338b3112cc13116c8361f95f12",
+  ".agents/skills/dooku-minimize-code/agents/openai.yaml": "8619a54e8c098122a7f3881394f84ca89b684366e848233a29ad18b6ec363935",
+  ".agents/skills/dooku-review/SKILL.md": "e87e98e13c957172b7bde2d897c209602a1c544493deda9f821fee5a43ca7767",
+  ".agents/skills/dooku-review/agents/openai.yaml": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+  ".claude/skills/dooku-minimize-code/SKILL.md": "25513eb5b27243b99ed03dc1641bd81db985cd370914a04c5970a6863b98f442",
+  ".claude/skills/dooku-review/SKILL.md": "2880aa454ca8ddc8e82d4eead3a4f48da322fe6a77f479531e5a0909b2d7c7bd",
+  ".gitattributes": "6fda4653ef71808abc2eb5e88b7cf1ec9912e800d3bad13d3b4f46abc8d6f7ea",
+  ".githooks/check-docs.sh": "64994cd7e6f818b53435aae0732b7c7988ab0494d4a3509e0c676e61aa144a33",
+  ".githooks/pre-commit": "7b16013f99c81c18b1707fae4cba236523d35ede14f46bde4fcf04d8e66b6ab2",
+  ".github/copilot-instructions.md": "82dda42b14df8b9d6915f5f3db63de2abbbb7b399eaeb9854f943a1e1851a71a",
+  ".github/instructions/doc-review.instructions.md": "265678932cd7e284daa291be1793f2a021001fdba1714c01e5fb42852e9ea6e6",
+  ".github/workflows/doc-check.yml": "853dff3f1baeae6543c024a354dcc17f95bdc829b7c5c215d790f162893b3a23",
+  "AGENTS.md": "976fedfa7dd4b9280484ef81a2233de26d265ecc1bd88e62c973848d64c7969b",
+  "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+  "docs/business/TEMPLATE.md": "5afb5042ef26bc39a6e6e2475ef09e8aadc79a7866efbb5c02872e8b8a94f166",
+  "docs/environment.md": "8015e8c2458fe56715c15dde93684e9f617a3d21bbd9ea310a9b64f570ebe87d",
+  "docs/standards/csharp.md": "bc8431a72540aed16a42eba26fb5575252d0a2523255143cbd0f210b83f07b7a",
+  "docs/technical/TEMPLATE.md": "d0fa0fd2de4e5867d5d3d7661554352f27b62d964a61e76d4e3cbe1c66379539"
+}

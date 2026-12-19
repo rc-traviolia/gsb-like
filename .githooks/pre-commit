@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec bash "${0%/*}/check-docs.sh" staged

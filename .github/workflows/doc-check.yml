@@ -1,0 +1,28 @@
+# Runs the doc check on every pull request. Make the "doc-check" job a required
+# status check in the branch settings so a pull request cannot merge without it.
+# A pull request with the label skip-doc-check skips the job, which GitHub counts
+# as passing. Use the label for a change that no doc edit can satisfy.
+name: Doc check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+permissions:
+  contents: read
+jobs:
+  doc-check:
+    if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-doc-check') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # Runs the base branch's copy of the script, so that a pull request cannot
+      # change the check that runs on it. The pull request that installs the workflow
+      # runs its own copy, because the base branch has none yet.
+      - run: |
+          if [ -n "$(git ls-tree "origin/$BASE" .githooks/check-docs.sh)" ]; then
+            git checkout "origin/$BASE" -- .githooks/check-docs.sh
+          fi
+          bash .githooks/check-docs.sh base "origin/$BASE"
+        env:
+          BASE: ${{ github.base_ref }}
